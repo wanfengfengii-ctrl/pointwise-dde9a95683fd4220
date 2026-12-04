@@ -1,5 +1,3 @@
-
-
 # Pointwise local credentials and dependencies
 node_modules/
 .venv/
@@ -15,3 +13,10 @@ credentials.json
 *token*.json
 *.pem
 *.key
+a43608f
+
+# Local SQLite databases and demo runtime artifacts
+data/*.sqlite3
+data/*.sqlite3-*
+data/*.db
+data/*.log
